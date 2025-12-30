@@ -60,33 +60,21 @@
                 <span class="hidden sm:inline text-sm font-normal text-gray-500 ml-2">Voyage en Francais</span>
             </h1>
 
-            <!-- Mobile Menu Button -->
-            <button id="menu-btn" class="md:hidden text-2xl text-orange-600 focus:outline-none">
+            <!-- Menu Button (always visible) -->
+            <button id="menu-btn" class="text-2xl text-orange-600 focus:outline-none hover:text-orange-700 transition-colors">
                 <i class="fa-solid fa-bars"></i>
             </button>
-
-            <!-- Desktop Nav -->
-            <nav class="hidden md:block">
-                <ul class="flex gap-6">
-                    <li><a href="#hero" class="font-medium hover:text-orange-500 transition-colors">開始</a></li>
-                    <li><a href="#unit1" class="font-medium hover:text-orange-500 transition-colors">單元一</a></li>
-                    <li><a href="#unit2" class="font-medium hover:text-orange-500 transition-colors">單元二</a></li>
-                    <li><a href="#unit3" class="font-medium hover:text-orange-500 transition-colors">單元三</a></li>
-                    <li><a href="#unit4" class="font-medium hover:text-orange-500 transition-colors">單元四</a></li>
-                    <li><a href="#quiz" class="font-medium hover:text-orange-500 transition-colors">測驗</a></li>
-                </ul>
-            </nav>
         </div>
 
-        <!-- Mobile Nav -->
-        <nav id="mobile-menu" class="hidden md:hidden bg-white border-t border-orange-100">
+        <!-- Dropdown Menu -->
+        <nav id="mobile-menu" class="hidden bg-white border-t border-orange-100 shadow-lg">
             <ul class="flex flex-col">
-                <li><a href="#hero" class="block px-4 py-3 hover:bg-orange-50 transition-colors">開始 (Start)</a></li>
-                <li><a href="#unit1" class="block px-4 py-3 hover:bg-orange-50 transition-colors">單元一 - 基礎入門</a></li>
-                <li><a href="#unit2" class="block px-4 py-3 hover:bg-orange-50 transition-colors">單元二 - 日常生活</a></li>
-                <li><a href="#unit3" class="block px-4 py-3 hover:bg-orange-50 transition-colors">單元三 - 時間日期</a></li>
-                <li><a href="#unit4" class="block px-4 py-3 hover:bg-orange-50 transition-colors">單元四 - 美食饗宴</a></li>
-                <li><a href="#quiz" class="block px-4 py-3 hover:bg-orange-50 transition-colors">測驗 (Quiz)</a></li>
+                <li><a href="#hero" class="block px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-600 transition-colors cursor-pointer border-b border-orange-50">開始 (Start)</a></li>
+                <li><a href="#unit1" class="block px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-600 transition-colors cursor-pointer border-b border-orange-50">單元一 - 基礎入門</a></li>
+                <li><a href="#unit2" class="block px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-600 transition-colors cursor-pointer border-b border-orange-50">單元二 - 日常生活</a></li>
+                <li><a href="#unit3" class="block px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-600 transition-colors cursor-pointer border-b border-orange-50">單元三 - 時間日期</a></li>
+                <li><a href="#unit4" class="block px-4 py-3 text-gray-700 hover:bg-orange-50 hover:text-orange-600 transition-colors cursor-pointer border-b border-orange-50">單元四 - 美食饗宴</a></li>
+                <li><a href="#quiz" class="block px-4 py-3 text-orange-600 font-medium hover:bg-orange-100 transition-colors cursor-pointer">測驗 (Quiz)</a></li>
             </ul>
         </nav>
     </header>
