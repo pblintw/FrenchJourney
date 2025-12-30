@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>法語啟程 Voyage en Français - 零基礎法文學習</title>
+    <meta name="description"
+        content="專為初學者設計的法文學習網站。透過互動式單元學習日常法語、數字與對話。 (Learn French basics with Traditional Chinese and English support)">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1 class="logo"><i class="fa-solid fa-earth-europe"></i> 法語啟程 <span class="sub-logo">Voyage en
+                    Français</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">開始 (Start)</a></li>
+                    <li><a href="#unit1">單元一 (Unit 1)</a></li>
+                    <li><a href="#unit2">單元二 (Unit 2)</a></li>
+                    <li><a href="#quiz">測驗 (Quiz)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <h2>開啟你的法語之旅</h2>
+                <h3 class="hero-subtitle">Unlock the Beauty of French</h3>
+                <p>今天就開始學習。適合零基礎，包含問候、數字與日常用語。<br>
+                    Start your journey today. Learn greetings, numbers, and basic phrases.</p>
+                <a href="#unit1" class="btn btn-primary">開始學習 (Start Learning)</a>
+            </div>
+        </section>
+
+        <!-- Unit 1 -->
+        <section id="unit1" class="unit-section">
+            <div class="container">
+                <div class="unit-header">
+                    <span class="unit-badge">Unit 1</span>
+                    <h2>基礎入門 (The Basics)</h2>
+                    <p>學習最基本的問候語與數字。 (Learn greetings and numbers.)</p>
+                </div>
+
+                <!-- Lesson 1.1: Greetings -->
+                <div class="lesson-group">
+                    <h3><i class="fa-regular fa-comment-dots"></i> 下午好，你好！(Greetings)</h3>
+                    <div class="card-grid" id="greetings-grid">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Lesson 1.2: Numbers -->
+                <div class="lesson-group">
+                    <h3><i class="fa-solid fa-arrow-down-1-9"></i> 數字 1-10 (Numbers)</h3>
+                    <div class="card-grid" id="numbers-grid">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit 2 -->
+        <section id="unit2" class="unit-section bg-cream-alt">
+            <div class="container">
+                <div class="unit-header">
+                    <span class="unit-badge">Unit 2</span>
+                    <h2>日常生活 (Daily Life)</h2>
+                    <p>顏色與常用短句。 (Colors and common phrases.)</p>
+                </div>
+
+                <!-- Lesson 2.1: Colors -->
+                <div class="lesson-group">
+                    <h3><i class="fa-solid fa-palette"></i> 顏色 (Colors)</h3>
+                    <div class="card-grid" id="colors-grid">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Lesson 2.2: Phrases -->
+                <div class="lesson-group">
+                    <h3><i class="fa-solid fa-comments"></i> 實用短句 (Phrases)</h3>
+                    <div class="card-grid wide-grid" id="phrases-grid">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>學習成果測驗 (Quiz)</h2>
+                    <p>測試看看到目前為止你學會了多少。<br>Test what you've learned so far.</p>
+                </div>
+
+                <div id="quiz-container" class="quiz-card">
+                    <button id="start-quiz-btn" class="btn btn-primary">開始測驗 (Start Quiz)</button>
+                    <div id="quiz-content" class="hidden">
+                        <div id="question-text" class="question-text"></div>
+                        <div id="options-container" class="options-grid"></div>
+                        <div id="feedback" class="feedback-msg"></div>
+                    </div>
+                    <div id="quiz-result" class="hidden">
+                        <h3>恭喜完成！ (Félicitations!)</h3>
+                        <p id="final-score"></p>
+                        <button id="restart-quiz-btn" class="btn btn-secondary">再試一次 (Try Again)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 法語啟程 (Voyage en Français). Created with AI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
